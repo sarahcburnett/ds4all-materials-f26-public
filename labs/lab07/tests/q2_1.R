@@ -20,7 +20,7 @@ test = list(
         .pg <- .t_get("penguins")
         .t_check(is.data.frame(.pg) && nrow(.pg) == 342 &&
                    all(c("species", "bill_length_mm", "bill_depth_mm", "flipper_length_mm", "body_mass_g") %in% names(.pg)),
-                 "`penguins` isn't the table the lab started with. Run the cell that reads `data/penguins.csv` again.")
+                 "`penguins` should have 342 rows: the penguins with measurements. Run the setup cell, then the cells at the start of Part 2.")
         .v <- .t_get("penguins_grouped")
         .t_check(!is.null(.v),
                  "`penguins_grouped` does not exist yet. Fill in the blank and run the cell.")

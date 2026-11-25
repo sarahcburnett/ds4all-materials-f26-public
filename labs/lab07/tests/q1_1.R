@@ -69,6 +69,10 @@ test = list(
                  "Replace the ... in the axis labels with labels in plain words.")
         .t_check(!identical(.t_lab(.p, "x"), "WaveletVar") && !identical(.t_lab(.p, "y"), "WaveletCurt"),
                  "Label the axes in plain words, not with the column names.")
+        .t_check(.t_has_label(.p, "caption"),
+                 "The plot needs a caption that names the source of the data. In labs(), add caption = \"Source: Banknote Authentication, UCI Machine Learning Repository\".")
+        .t_check(grepl("uci|repository|lohweg", tolower(.t_lab(.p, "caption"))),
+                 "The caption should name the source of the data: \"Source: Banknote Authentication, UCI Machine Learning Repository\".")
       }
     )
   )

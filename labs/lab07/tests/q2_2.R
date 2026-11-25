@@ -89,7 +89,7 @@ test = list(
                  "Finish `group_predicted` first.")
         .v <- .t_get("group_accuracy")
         .t_check(!is.null(.v),
-                 "`group_accuracy` is still NULL. Replace the placeholder with your code.")
+                 "`group_accuracy` is still NULL. Replace the placeholder with your code. If R said \"level sets of factors are different\", you compared the predictions with the species. Compare them with `penguin_test$group`.")
         .t_check(!is.data.frame(.v),
                  "`group_accuracy` is a table. It should be a single number.")
         .t_check(is.numeric(.v) && length(.v) == 1 && !is.na(.v),
